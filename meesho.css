@@ -1,0 +1,567 @@
+.head{
+    display: flex;
+    gap:60px;
+}
+#search{
+    
+    width: 500px;
+    height: 40px;
+    margin-top: 35px;
+    margin-left: 50px;
+    border: 0.8px solid;
+    border-radius: 5px;
+}
+.navi {
+    font-size: large;
+    width: 100px;
+    position: relative;
+    margin-top: 35px;
+    
+   
+
+}
+.navi a {
+  color: black;
+  text-decoration: none;
+
+
+}
+
+
+
+
+
+
+
+
+img{
+ position: relative;
+ left: 0px;
+ width:90px;
+ margin-top: 0px;
+
+
+
+}
+.navig{
+    width: 50px;
+    position: relative;
+    margin-top: 35px;
+    font-size: larger;
+
+}
+.profile{
+    display: flex;
+    margin-top: 3px;
+}
+.line{
+    display: flex;
+    margin-top: 0px;
+}
+.profile:hover{
+    color: plum;
+    cursor: pointer;
+}
+#one:hover{
+    color: plum;
+    cursor: pointer;
+}
+.hori{
+    display: flex;
+    border-left: 0.1px solid peachpuff;
+    height: 90px;
+    
+
+
+}
+  .link ul{
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    
+    
+}
+
+ .link  li a{
+   text-decoration: none;
+   color: black;
+   background-color: gainsboro;
+   padding: 5px;
+   background-attachment: fixed;
+    
+   
+
+}
+
+.link li{
+    display: inline;
+   
+    
+}
+
+#image{
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: block;
+
+
+}
+.image-container{
+  position: relative;
+  display: inline-block;
+
+}
+ #button {
+  position: absolute;
+  bottom: 20px; 
+  left: 1000px;
+  padding: 10px 20px;
+  background-color: whitesmoke;
+  color:black;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  height: 50px;
+  
+}
+#content{
+  position: absolute;
+  left: 1000px;
+  top: 40px;
+  color: whitesmoke;
+  width: 250px;
+  font-weight:bold;
+
+}
+.return{
+  display: flex;
+  flex-direction: row;
+
+}
+
+#returning{
+  display: flex;
+  justify-content: center;
+}
+.imageone{
+ width: 20px;
+ height: 20px;
+ display: inline;
+
+}
+
+.semi-circle {
+  width: 150px;
+  height: 140px;
+  background-color: gainsboro; /* choose your background color */
+  border-top-left-radius: 80px;
+  border-top-right-radius: 80px;
+  margin-top: 60px;
+  overflow: hidden;
+  
+  justify-content: center;
+  align-items: center;
+  display: inline-block;
+  
+  
+}
+
+.semi-circle img {
+  width: 100px; 
+  height: auto;
+  position: relative;
+  margin-left: 30px;
+  margin-top: 30px;
+  gap: 10px;
+}
+.space{
+  display: flex;
+  gap: 20px;
+
+
+}
+#gold-image{
+ width: 100%;
+ height: auto;
+ margin-top: 60px;
+ display: block;
+
+
+}
+.button{
+  position: absolute;
+  margin-left: 200px;
+  margin-top: 0px;
+  
+  bottom: 70px;
+  left: 0px;
+  padding: 10px 20px;
+  background-color:rgba(88, 18, 18, 0.651);
+  border: 1px solid goldenrod;
+  cursor: pointer;
+  border-radius: 5px;
+  color: goldenrod;
+
+
+}
+#image-container {
+position: relative;
+
+}
+.five{
+  position: absolute;
+  bottom:300px ;
+  left: 900px;
+  width: 110px;
+
+}
+.six{
+  position: absolute;
+  bottom:300px ;
+  left: 1050px;
+  width: 110px;
+  
+
+}
+.seven{
+  position: absolute;
+  
+  left: 900px;
+  width: 110px;
+  top: 300px;
+
+}
+.eight{
+  position: absolute;
+  
+  left: 1050px;
+  width: 110px;
+  top:300px
+
+}
+
+
+.brand{
+  margin-left: 50px;
+  margin-top: 60px;
+
+
+
+}
+.brand{
+  display: inline;
+
+}
+ .four{
+  margin-top: 60px;
+
+
+ }
+.view{
+  position: relative;
+  left: 1200px;
+  bottom: 40px;
+  font-size: larger;
+  height: 30px;
+  color: purple;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+}
+
+
+
+.carousel-inner {
+
+  width: 100%;
+  max-width: 700px; /* or whatever fits your design */
+  height: auto;
+  
+}
+.carousel-inner img {
+  width: 34%;
+  height: auto;
+ 
+}
+
+.slider {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  
+}
+
+.slide-track {
+  display: flex;
+  animation: scroll 20s linear infinite;
+}
+
+.slide-track img {
+  width: 200px;
+  margin: 0 10px;
+  border: 1px solid gainsboro;
+  margin-top: 50px;
+  border-radius: 10px;
+  height: 90px;
+  background-color: aliceblue;
+  display: flex;
+  gap: 20px;
+  box-shadow: 10px gainsboro;
+  
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.slider:hover .slide-track {
+  animation-play-state: paused;
+}
+
+
+.strip{
+  position: relative;
+  margin-top: 30px;
+}
+
+
+#shop{
+ width: 100%;
+ height: auto;
+ 
+
+}
+
+#kel{
+position: absolute;
+bottom: 50px;
+right: 1100px;
+color: purple;
+width: 120px;
+font-size: large;
+padding: 6px;
+border-radius: 5px;
+
+
+}
+
+
+
+
+div.gallery {
+  margin: 5px;
+  
+  float: left;
+  width: 150px;
+  
+  
+  
+}
+
+
+
+div.gallery img {
+  width: 100%;
+  height: auto;
+
+}
+
+.bottom{
+  left: 490px;
+  bottom: 350px;
+  
+}
+.desc{
+  
+left: 490px;
+  bottom: 250px;
+
+
+}
+.full{
+ 
+ display: flex;
+ flex-wrap: wrap;
+ flex-direction: row;
+ gap: 40px;
+ margin-left: 50px ;
+margin-top: 150px;
+  
+
+
+
+
+
+
+}
+.size ,.description{
+  
+
+
+
+}
+
+.size{
+width: 200px;
+  height: 150px;
+ 
+}
+.photo{
+  border: 1px solid gainsboro;
+  
+  left: 100px;
+  padding: 5px;
+  box-shadow: 0.5px;
+  border-radius: 5px;
+  
+}
+.description{
+ color: gray;
+
+
+
+}
+.rating{
+  border: 1px solid green;
+  color: aliceblue;
+  background-color: green;
+  border-radius: 7px;
+  padding: 2px;
+}
+.delivery{
+   color: cadetblue;
+
+
+}
+.side{
+position: relative;
+bottom: 2150px;
+margin-left: 80px;
+
+width: 300px;
+
+
+
+}
+.relevence{
+  border: 1px solid gainsboro;
+  border-radius: 5px ;
+  width: 300px;
+  height: 40px;
+  
+}
+.category{
+ ;
+
+
+}
+.end{
+  display: flex;
+  flex-direction: row;
+  width: 1100px;
+  height: 300px;
+  
+}
+
+
+
+
+.footer{
+position: relative;
+top:10px;
+width: 500px;
+
+
+
+
+}
+.end-details{
+  display: flex;
+  justify-content: center;
+  
+  
+}
+.appstore{
+ width:  200px;
+ height: 50px;
+
+}
+.app{
+  width: 20px;
+  height: 20px;
+}
+.down{
+ position: relative;
+ top: 90px;
+ left: 100px;
+
+
+
+}
+.drop{
+  width: 1000px;
+  
+}
+.h,.p{
+  display: block;
+}
+
+
+  .dropdown-content {
+    display: none;
+  }
+
+  .dropdown-content.active {
+    display: block;
+  }
+
+  h2.showContent {
+    cursor: pointer;
+  }
+  
+  #meesho{
+    width: 1000px;
+   color: whitesmoke;
+   
+
+
+  }
+  .dropdown{
+    position: relative;
+    margin-top: 30px;
+    margin-left: 150px;
+
+  }
+
+    .content {
+    display: none;
+  }
+
+  .content.active {
+    display: block;
+  }
+
+.down{
+  display: flex;
+  flex-direction: column;
+}
+
+.stop{
+  display: flex;
+  flex-direction: column;
+}
+
+.content,
+.color-content {
+  display: none;
+}
+
+.content.active,
+.color-content.active {
+  display: block;
+}
+
